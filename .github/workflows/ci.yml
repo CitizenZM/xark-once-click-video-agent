@@ -1,5 +1,7 @@
 name: ci
-on: [push, pull_request]
+on:
+  # Manual only (owner rule 2026-12-20): no push/pull_request CI on GitHub Actions; local CI on the Studio covers routine testing.
+  workflow_dispatch:
 jobs:
   test:
     runs-on: ubuntu-latest
